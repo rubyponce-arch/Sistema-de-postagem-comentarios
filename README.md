@@ -51,3 +51,6 @@ O sistema deve identificar o **autor de cada comentário**.
 **RF12**
 
 O sistema deve permitir que uma postagem possua **zero ou vários comentários**.
+
+## Modelagem Conceitual 
+![](sistemaRS.png)
